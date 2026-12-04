@@ -42,7 +42,7 @@ export const projectsData = [
     liveUrl: "",
     visualType: "code",
   },
-{
+  {
     id: 2,
     title: "Enterprise EDR & SIEM Integration",
     category: "IT & Security",
